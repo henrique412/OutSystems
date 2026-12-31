@@ -67,18 +67,21 @@ A Inteligência Artificial é aplicada no ponto de maior atrito do processo — 
 > Substitua os caminhos abaixo pelos arquivos da pasta `docs/screenshots/` no seu repositório.
 
 ### Dashboard e Visão Geral
-![Dashboard](docs/screenshots/dashboard.png)
+<img width="1920" height="1080" alt="Desktop Screenshot 2026 12 31 - 14 37 28 85" src="https://github.com/user-attachments/assets/5df26c9a-e50a-4147-8f8a-e660dfaa99f3" />
+
 
 ### Lista e Gestão de Tickets
-![Tickets](docs/screenshots/tickets.png)
+<img width="1920" height="1080" alt="Desktop Screenshot 2026 12 31 - 14 38 00 62" src="https://github.com/user-attachments/assets/30ab6ad6-2405-41a7-877a-8d83347d6796" />
+
 
 ### Detalhe do Ticket e Comentários
-![Ticket Detail](docs/screenshots/ticket-detail.png)
+
+<img width="1920" height="1080" alt="Desktop Screenshot 2026 12 31 - 14 39 48 23" src="https://github.com/user-attachments/assets/a5ae511b-0b50-4d27-a3b1-0f52014dfae5" />
+
 
 ### Logs de Auditoria
-![Audit Logs](docs/screenshots/audit-logs.png)
+<img width="1920" height="1080" alt="Desktop Screenshot 2026 12 31 - 14 40 09 15" src="https://github.com/user-attachments/assets/c5d093d0-20f5-4639-8e2b-63a26a5422f5" />
 
----
 
 ## 🚀 Como Testar a Solução
 
